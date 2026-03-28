@@ -1,0 +1,10 @@
+langchain==0.3.15
+python-dotenv==1.0.1
+streamlit==1.42.0
+unstructured==0.16.12
+tiktoken==0.8.0
+faiss-cpu==1.10.0
+libmagic==1.0
+python-magic==0.4.27
+python-magic-bin==0.4.14
+openai==1.65.0
