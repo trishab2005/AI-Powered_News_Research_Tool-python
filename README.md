@@ -69,4 +69,7 @@ streamlit run main.py
 ```
 ## Screenshot :
 <img width="1440" height="737" alt="Screenshot 2026-03-28 at 6 26 13 PM" src="https://github.com/user-attachments/assets/524c9f34-d2d1-4321-9d18-ef8caea421a6" />
+<img width="1440" height="900" alt="Screenshot 2026-04-02 at 6 22 32 PM" src="https://github.com/user-attachments/assets/ca7239bd-d5aa-42a4-bfd4-d3cec6e2c87a" />
+
+
 
